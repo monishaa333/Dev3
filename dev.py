@@ -1,2 +1,2 @@
 print("vvce")
-ptint("mys")
+print("mys")
